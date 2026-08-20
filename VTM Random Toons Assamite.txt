@@ -1,0 +1,168 @@
+------------------------------------------
+---------Basic Info---------
+Name: Austin Stoll
+Gender: Male
+Concept: Criminal
+Nature: Bon Vivant
+Demeanor: Bravo
+Sect: Independent
+Clan: Assamite
+Generation: 10th
+Derangement: None
+---------Attributes---------
+physical---> str, dex, stam: [1, 1, 4]
+social---> cha, man, app: [4, 1, 5]
+mental---> per, int, wits: [3, 2, 3]
+---------Abilities---------
+talents---> Alertness, Athletics, Brawl, Empathy, Expression, Intimidation, Leadership, Streetwise, Subterfuge: [1, 2, 1, 0, 0, 0, 0, 0, 1]
+skills---> Animal Ken, Crafts, Drive, Etiquette, Firearms, Melee, Performance, Security, Stealth, Survival [1, 4, 0, 2, 1, 0, 2, 1, 1, 1]
+knowledges---> Academics, Computer, Finance, Investigation, Law, Linguistics, Medicine, Occult, Politics, Science: [2, 1, 1, 0, 0, 2, 1, 2, 0, 0]
+---------Disciplines---------
+Disciplines--->  [3, 2, 4, 'Celerity', 'Obfuscate', 'Quietus']
+---------Virtues---------
+Virtues--->  [2, 4, 4, 'Conscience/Conviction', 'Self_control/Instinct', 'Courage']
+------------------------------------------
+------------------------------------------
+---------Basic Info---------
+Name: Everleigh Finch
+Gender: Female
+Concept: Outsider
+Nature: Vigilante
+Demeanor: Survivor
+Sect: Independent
+Clan: Assamite
+Generation: 9
+Derangement: None
+---------Attributes---------
+physical---> str, dex, stam: [4, 3, 3]
+social---> cha, man, app: [2, 1, 3]
+mental---> per, int, wits: [3, 2, 3]
+---------Abilities---------
+talents---> Alertness, Athletics, Brawl, Empathy, Expression, Intimidation, Leadership, Streetwise, Subterfuge: [1, 1, 0, 2, 1, 2, 0, 2, 0]
+skills---> Animal Ken, Crafts, Drive, Etiquette, Firearms, Melee, Performance, Security, Stealth, Survival [0, 1, 1, 0, 2, 1, 3, 1, 1, 3]
+knowledges---> Academics, Computer, Finance, Investigation, Law, Linguistics, Medicine, Occult, Politics, Science: [2, 0, 0, 0, 0, 1, 0, 1, 0, 1]
+---------Disciplines---------
+Disciplines--->  [4, 1, 4, 'Celerity', 'Obfuscate', 'Quietus']
+---------Virtues---------
+Virtues--->  [3, 4, 3, 'Conscience/Conviction', 'Self_control/Instinct', 'Courage']
+------------------------------------------
+------------------------------------------
+---------Basic Info---------
+Name: Claire Ellis
+Gender: Female
+Concept: Investigator
+Nature: Architect
+Demeanor: Benefactor
+Sect: Independent
+Clan: Assamite
+Generation: 9
+Derangement: None
+---------Attributes---------
+physical---> str, dex, stam: [3, 2, 3]
+social---> cha, man, app: [3, 4, 3]
+mental---> per, int, wits: [2, 3, 1]
+---------Abilities---------
+talents---> Alertness, Athletics, Brawl, Empathy, Expression, Intimidation, Leadership, Streetwise, Subterfuge: [0, 2, 0, 1, 1, 0, 0, 1, 0]
+skills---> Animal Ken, Crafts, Drive, Etiquette, Firearms, Melee, Performance, Security, Stealth, Survival [0, 4, 1, 1, 0, 1, 0, 1, 1, 0]
+knowledges---> Academics, Computer, Finance, Investigation, Law, Linguistics, Medicine, Occult, Politics, Science: [1, 2, 1, 2, 1, 1, 1, 0, 0, 4]
+---------Disciplines---------
+Disciplines--->  [4, 3, 2, 'Celerity', 'Obfuscate', 'Quietus']
+---------Virtues---------
+Virtues--->  [3, 3, 4, 'Conscience/Conviction', 'Self_control/Instinct', 'Courage']
+------------------------------------------
+------------------------------------------
+---------Basic Info---------
+Name: Sophie Keller
+Gender: Female
+Concept: Intellectual
+Nature: Pedagogue
+Demeanor: Tycoon
+Sect: Independent
+Clan: Assamite
+Generation: 9
+Derangement: None
+---------Attributes---------
+physical---> str, dex, stam: [2, 2, 2]
+social---> cha, man, app: [1, 5, 4]
+mental---> per, int, wits: [1, 2, 5]
+---------Abilities---------
+talents---> Alertness, Athletics, Brawl, Empathy, Expression, Intimidation, Leadership, Streetwise, Subterfuge: [0, 2, 2, 2, 1, 0, 4, 2, 0]
+skills---> Animal Ken, Crafts, Drive, Etiquette, Firearms, Melee, Performance, Security, Stealth, Survival [1, 0, 2, 0, 0, 2, 0, 0, 0, 0]
+knowledges---> Academics, Computer, Finance, Investigation, Law, Linguistics, Medicine, Occult, Politics, Science: [2, 1, 3, 1, 0, 1, 0, 0, 1, 0]
+---------Disciplines---------
+Disciplines--->  [2, 3, 4, 'Celerity', 'Obfuscate', 'Quietus']
+---------Virtues---------
+Virtues--->  [2, 4, 4, 'Conscience/Conviction', 'Self_control/Instinct', 'Courage']
+------------------------------------------
+------------------------------------------
+---------Basic Info---------
+Name: Caleb October
+Gender: Male
+Concept: Outsider
+Nature: Chameleon
+Demeanor: Pedagogue
+Sect: Independent
+Clan: Assamite
+Generation: 9
+Derangement: None
+---------Attributes---------
+physical---> str, dex, stam: [3, 2, 5]
+social---> cha, man, app: [1, 2, 3]
+mental---> per, int, wits: [1, 4, 3]
+---------Abilities---------
+talents---> Alertness, Athletics, Brawl, Empathy, Expression, Intimidation, Leadership, Streetwise, Subterfuge: [1, 3, 0, 0, 3, 2, 0, 0, 4]
+skills---> Animal Ken, Crafts, Drive, Etiquette, Firearms, Melee, Performance, Security, Stealth, Survival [0, 1, 0, 1, 1, 1, 1, 1, 1, 2]
+knowledges---> Academics, Computer, Finance, Investigation, Law, Linguistics, Medicine, Occult, Politics, Science: [1, 0, 1, 0, 0, 1, 0, 0, 0, 2]
+---------Disciplines---------
+Disciplines--->  [2, 4, 3, 'Celerity', 'Obfuscate', 'Quietus']
+---------Virtues---------
+Virtues--->  [3, 3, 4, 'Conscience/Conviction', 'Self_control/Instinct', 'Courage']
+------------------------------------------
+------------------------------------------
+---------Basic Info---------
+Name: Peyton Fleet
+Gender: Female
+Concept: Investigator
+Nature: Defender
+Demeanor: Sociopath
+Sect: Independent
+Clan: Assamite
+Generation: 9
+Derangement: None
+---------Attributes---------
+physical---> str, dex, stam: [3, 4, 1]
+social---> cha, man, app: [2, 2, 2]
+mental---> per, int, wits: [2, 4, 4]
+---------Abilities---------
+talents---> Alertness, Athletics, Brawl, Empathy, Expression, Intimidation, Leadership, Streetwise, Subterfuge: [0, 0, 0, 1, 2, 1, 0, 1, 0]
+skills---> Animal Ken, Crafts, Drive, Etiquette, Firearms, Melee, Performance, Security, Stealth, Survival [2, 0, 2, 1, 0, 1, 1, 1, 0, 1]
+knowledges---> Academics, Computer, Finance, Investigation, Law, Linguistics, Medicine, Occult, Politics, Science: [2, 2, 1, 2, 0, 3, 1, 1, 1, 0]
+---------Disciplines---------
+Disciplines--->  [4, 3, 2, 'Celerity', 'Obfuscate', 'Quietus']
+---------Virtues---------
+Virtues--->  [3, 3, 4, 'Conscience/Conviction', 'Self_control/Instinct', 'Courage']
+------------------------------------------
+------------------------------------------
+---------Basic Info---------
+Name: Jameson Lightfoot
+Gender: Male
+Concept: Drifter
+Nature: Masochist
+Demeanor: Gambler
+Sect: Independent
+Clan: Assamite
+Generation: 9
+Derangement: None
+---------Attributes---------
+physical---> str, dex, stam: [3, 3, 2]
+social---> cha, man, app: [3, 5, 2]
+mental---> per, int, wits: [2, 3, 1]
+---------Abilities---------
+talents---> Alertness, Athletics, Brawl, Empathy, Expression, Intimidation, Leadership, Streetwise, Subterfuge: [1, 0, 1, 0, 0, 1, 0, 0, 2]
+skills---> Animal Ken, Crafts, Drive, Etiquette, Firearms, Melee, Performance, Security, Stealth, Survival [1, 1, 2, 0, 0, 1, 0, 3, 0, 1]
+knowledges---> Academics, Computer, Finance, Investigation, Law, Linguistics, Medicine, Occult, Politics, Science: [0, 1, 1, 2, 3, 2, 1, 1, 2, 0]
+---------Disciplines---------
+Disciplines--->  [4, 4, 1, 'Celerity', 'Obfuscate', 'Quietus']
+---------Virtues---------
+Virtues--->  [4, 2, 4, 'Conscience/Conviction', 'Self_control/Instinct', 'Courage']
+------------------------------------------

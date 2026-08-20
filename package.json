@@ -1,0 +1,13 @@
+{
+  "name": "vtm-toon-studio",
+  "version": "2.3.0",
+  "private": true,
+  "description": "Roll random Vampire: The Masquerade characters (all V20 clans and bloodlines) and download real, filled sheets — one self-contained HTML file.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tools/test_generator.cjs",
+    "test:fill": "node tools/test_fill.cjs \"VTM Random Toons Assamite.txt\" \"VampireRev1-Page_BlankSkills_Editable.pdf\" src/field-map.json out",
+    "check": "node --check src/names.js && node --check src/generator.js && node --check src/parser.js && node --check src/fill.js && node --check src/app.ui.js && node --check src/atmosphere.js",
+    "build": "python tools/build.py"
+  }
+}

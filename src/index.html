@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Roll random Vampire: The Masquerade characters (all V20 clans and bloodlines) and download real, filled character sheets — 100% in your browser." />
+<meta name="theme-color" content="#0c0708" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%F0%9F%A6%87%3C/text%3E%3C/svg%3E" />
+<title>VtM Toon Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap"
+  rel="stylesheet"
+/>
+<style>/*__STYLES__*/</style>
+</head>
+<body>
+<div class="vbg" aria-hidden="true">
+  <div class="vbg-damask"></div>
+  <div class="vbg-glow"></div>
+  <div class="vbg-crest"></div>
+  <canvas class="vbg-embers"></canvas>
+  <div class="vbg-grain"></div>
+  <div class="vbg-vignette"></div>
+</div>
+<div class="vbg-frame" aria-hidden="true"></div>
+<div class="vbg-corner tl" aria-hidden="true"></div>
+<div class="vbg-corner tr" aria-hidden="true"></div>
+<div class="vbg-corner bl" aria-hidden="true"></div>
+<div class="vbg-corner br" aria-hidden="true"></div>
+<div class="vbg-wall left" aria-hidden="true">
+  <div class="vbg-sig camarilla"></div>
+  <div class="vbg-sig anarch"></div>
+  <div class="vbg-sig pentagram"></div>
+  <div class="vbg-sig ankh"></div>
+</div>
+<div class="vbg-wall right" aria-hidden="true">
+  <div class="vbg-sig sabbat"></div>
+  <div class="vbg-sig rose"></div>
+  <div class="vbg-sig anarch"></div>
+  <div class="vbg-sig ankh"></div>
+</div>
+<div class="wrap">
+  <div id="unsupported" class="unsupported hidden" role="alert"></div>
+  <header class="site">
+    <div class="langtoggle">
+      <button data-lang="en">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <h1>VtM Toon <span class="drop">Studio</span></h1>
+    <p class="tagline" data-i18n="tagline"></p>
+    <div class="rule"></div>
+  </header>
+
+  <section class="panel">
+    <div class="seg modeseg" id="modeSeg">
+      <button data-mode="generate" class="active" data-i18n="modeGenerate"></button>
+      <button data-mode="paste" data-i18n="modePaste"></button>
+    </div>
+
+    <div id="genPanel" class="modepanel">
+      <div class="genctrls">
+        <div class="genfield">
+          <label class="field-label" data-i18n="clan"></label>
+          <select id="clanSel"></select>
+        </div>
+        <div class="genfield">
+          <label class="field-label" data-i18n="generation"></label>
+          <select id="genSel"></select>
+        </div>
+        <div class="genfield genfield-num">
+          <label class="field-label" data-i18n="howMany"></label>
+          <input id="countInp" type="number" min="1" max="20" value="5" />
+        </div>
+        <div class="genfield">
+          <label class="field-label" data-i18n="seed"></label>
+          <div class="seedrow">
+            <input id="seedInp" type="text" maxlength="40" autocomplete="off" />
+            <button id="seedReset" class="btn ghost" type="button">&#x21bb;</button>
+          </div>
+        </div>
+        <button id="genBtn" class="btn primary" data-i18n="generate"></button>
+      </div>
+      <p class="hint" data-i18n="seedHint" style="margin: 10px 0 0"></p>
+    </div>
+
+    <div id="pastePanel" class="modepanel hidden">
+      <label class="field-label" for="input" data-i18n="inputLabel"></label>
+      <textarea id="input" spellcheck="false"></textarea>
+      <div class="controls">
+        <button id="fillBtn" class="btn primary" data-i18n="fill"></button>
+        <button id="sampleBtn" class="btn ghost" data-i18n="sample"></button>
+        <button id="clearBtn" class="btn ghost" data-i18n="clear"></button>
+        <span class="filedrop">
+          <span data-i18n="loadFile"></span>
+          <input id="fileInput" type="file" accept=".txt,text/plain" />
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="controls toolbar">
+      <div class="toolbar-left">
+        <label class="field-label" data-i18n="format"></label>
+        <div class="seg" id="formatSeg">
+          <button data-fmt="editable" class="active" data-i18n="editable"></button>
+          <button data-fmt="flattened" data-i18n="flattened"></button>
+        </div>
+      </div>
+      <div class="toolbar-right">
+        <span class="count" id="count"></span>
+        <button id="downloadAll" class="btn" data-i18n="downloadAll" disabled></button>
+        <button id="downloadPdf" class="btn" data-i18n="downloadPdf" disabled></button>
+      </div>
+    </div>
+    <p class="hint" data-i18n="formatHint" style="margin: 12px 0 0"></p>
+    <div class="controls coterie-actions">
+      <button id="exportBtn" class="btn ghost" data-i18n="exportJson" disabled></button>
+      <label class="btn ghost filebtn">
+        <span data-i18n="importJson"></span>
+        <input id="importFile" type="file" accept="application/json,.json" hidden />
+      </label>
+      <button id="printAll" class="btn ghost" data-i18n="printAll" disabled></button>
+      <label class="btn ghost filebtn">
+        <span data-i18n="useOwnSheet"></span>
+        <input id="templateFile" type="file" accept="application/pdf,.pdf" hidden />
+      </label>
+      <span id="templateStatus" class="hint" role="status" aria-live="polite"></span>
+    </div>
+  </section>
+
+  <section id="warnings" class="panel warnings hidden" role="status" aria-live="polite"></section>
+
+  <section id="results" class="grid" aria-live="polite"></section>
+
+  <p class="privacy">
+    <span class="dot-ok">●</span> <span data-i18n="privacy"></span>
+  </p>
+
+  <footer class="site">
+    <a class="dp-link" href="https://www.worldofdarkness.com/dark-pack" target="_blank"
+       rel="noopener noreferrer" aria-label="Dark Pack — World of Darkness fan content policy">
+      <!-- Official Dark Pack logo (Paradox Interactive), used unmodified as the
+           Dark Pack agreement requires. Injected by tools/build.py. -->
+      <img class="dp-logo" alt="Dark Pack" width="120" height="120"
+           src="data:image/png;base64,/*__DPLOGO__*/" />
+    </a>
+    <p class="legal">
+      Portions of the materials are the copyrights and trademarks of Paradox
+      Interactive AB, and are used with permission. All rights reserved. For more
+      information please visit <a href="https://www.worldofdarkness.com" target="_blank" rel="noopener noreferrer">worldofdarkness.com</a>.
+    </p>
+    <p class="legal" data-i18n="notOfficial"></p>
+    <p class="legal muted">No character sheet is bundled. The app fills the fan-made editable sheet
+      "Vampire Revised 1-Page (Blank Skills, Editable)" by
+      <a href="http://www.mrgone.rocksolidshells.com/" target="_blank" rel="noopener noreferrer">MrGone's Character Sheets</a>:
+      download your own free copy from his site and load it with "Use my own sheet".</p>
+    <p class="legal muted"><span id="version"></span></p>
+  </footer>
+</div>
+
+<script>/*__PDFLIB__*/</script>
+<script>/*__JSZIP__*/</script>
+<script>window.VTM_FIELD_MAP = /*__FIELDMAP__*/;</script>
+<script>window.VTM_TEMPLATE_B64 = "/*__TEMPLATE__*/";</script>
+<script>window.VTM_SAMPLE = /*__SAMPLE__*/;</script>
+<script>/*__PARSER__*/</script>
+<script>/*__NAMES__*/</script>
+<script>/*__GENERATOR__*/</script>
+<script>/*__FILL__*/</script>
+<script>/*__APPUI__*/</script>
+<script>/*__ATMOS__*/</script>
+</body>
+</html>

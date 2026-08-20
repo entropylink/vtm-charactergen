@@ -1,0 +1,25 @@
+# Output / generated character sheets
+output/
+out/
+
+# Generated sample sheets (regenerable from the .txt + template)
+# These follow the "<Name> - <Clan>.pdf" pattern; the blank template has no " - ".
+* - *.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# MrGone's sheet is fan work we never redistribute (keep any local copy untracked)
+VampireRev1-Page_BlankSkills_Editable.pdf
+out/
